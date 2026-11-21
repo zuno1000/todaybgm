@@ -72,7 +72,7 @@
       "calm"
     ],
     "channelId": "UCAqteep1Z1aHjN043TcSXbg",
-    "channelTitle": "SOULFI ROOM®"
+    "channelTitle": "SOULFI ROOM"
   },
   {
     "id": "1J4a9cT2lkw",
@@ -356,7 +356,7 @@
       "focus"
     ],
     "channelId": "UCAqteep1Z1aHjN043TcSXbg",
-    "channelTitle": "SOULFI ROOM®"
+    "channelTitle": "SOULFI ROOM"
   },
   {
     "id": "Gtb5JXVujBI",
@@ -550,20 +550,6 @@
     ],
     "channelId": "UCNaAEEC2W6lSnzTmmKjMCMg",
     "channelTitle": "Kodi Lofi"
-  },
-  {
-    "id": "ZIWjjE_zjGU",
-    "title": "Swing Beats Jazz Hop  Lo Fi  Chill Mix",
-    "genres": [
-      "lofi"
-    ],
-    "durationMin": 52,
-    "durationClass": "medium",
-    "mood": [
-      "calm"
-    ],
-    "channelId": "UCvSWGQIgBKLgP3HOxJoIs4g",
-    "channelTitle": "LOFI Moonlight"
   },
   {
     "id": "_ITiwPMUzho",
@@ -808,7 +794,7 @@
       "calm"
     ],
     "channelId": "UCAqteep1Z1aHjN043TcSXbg",
-    "channelTitle": "SOULFI ROOM®"
+    "channelTitle": "SOULFI ROOM"
   },
   {
     "id": "tiyuRJthHwc",
@@ -839,6 +825,21 @@
     ],
     "channelId": "UCfj4xwi09E5lWnBay8KYkAA",
     "channelTitle": "Lofi Tokyo Dreams"
+  },
+  {
+    "id": "vsh8OhkuUIE",
+    "title": "Chill lofi hip hop mix | Study, Work, Relax",
+    "genres": [
+      "lofi"
+    ],
+    "durationMin": 42,
+    "durationClass": "medium",
+    "mood": [
+      "focus",
+      "calm"
+    ],
+    "channelId": "UCLv5xqFvOJYciPdxbKx4z3A",
+    "channelTitle": "nana"
   },
   {
     "id": "zJcakvv31V0",
@@ -10085,7 +10086,7 @@
   },
   {
     "id": "vTNjirQVzkY",
-    "title": "Mochi’s Aesthetic Summer Mornings ☀️✨ Lofi Chill Music for Study & Relax 🎶 Gentl",
+    "title": "Mochi’s Aesthetic Spring Mornings ☀️✨ Lofi Chill Music for Study & Relax 🎶 Gentl",
     "genres": [
       "kawaii"
     ],
